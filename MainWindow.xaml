@@ -1,7 +1,7 @@
 <Window x:Class="SesYukseltici.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Ses Yükseltici" Width="660" SizeToContent="Height" ResizeMode="CanMinimize"
+        Title="Ses Yükseltici" Icon="icon.ico" Width="660" SizeToContent="Height" ResizeMode="CanMinimize"
         WindowStartupLocation="CenterScreen" Background="#0F1115" Foreground="#E8EAED"
         FontFamily="Segoe UI" FontSize="14" UseLayoutRounding="True">
 
@@ -133,9 +133,13 @@
     <StackPanel Margin="24,20,24,22">
         <!-- Başlık -->
         <Grid Margin="6,0,6,16">
-            <StackPanel>
-                <TextBlock Text="Ses Yükseltici" FontSize="26" FontWeight="SemiBold"/>
-                <TextBlock Text="Gecikmesiz ses güçlendirme · oyun ve film modları" Foreground="{StaticResource Muted}" Margin="0,2,0,0"/>
+            <StackPanel Orientation="Horizontal">
+                <Image Source="logo.png" Width="52" Height="52" VerticalAlignment="Center" Margin="0,0,14,0"
+                       RenderOptions.BitmapScalingMode="HighQuality"/>
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock Text="Ses Yükseltici" FontSize="26" FontWeight="SemiBold"/>
+                    <TextBlock Text="Gecikmesiz ses güçlendirme · oyun ve film modları" Foreground="{StaticResource Muted}" Margin="0,2,0,0"/>
+                </StackPanel>
             </StackPanel>
             <CheckBox x:Name="PowerSwitch" Style="{StaticResource Switch}" Content="Açık"
                       HorizontalAlignment="Right" VerticalAlignment="Center"/>

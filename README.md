@@ -7,7 +7,7 @@ Windows için basit bir ses yükseltme ve oyun modu programı. Bilgisayarın tü
 | Mod | Ne yapar |
 | --- | --- |
 | 🎯 Valo | Ayak sesi ve yetenek sesleri öne çıkar, patlama bası kısılır |
-| 🪖 Warzone | Uzak ayak sesi ve araçlar belirgin, silah sesi kulak patlatmaz |
+| 💣 Warzone | Uzak ayak sesi ve araçlar belirgin, silah sesi kulak patlatmaz |
 | 🚗 GTA 5 | Dolgun bas, motor sesi ve araç radyosu ön planda |
 | 📻 Radyo / Müzik | Sıcak, dolgun ve canlı ses |
 | 🎬 Sinema | Diyaloglar net, efektler dengeli |

@@ -36,7 +36,7 @@ public static class Presets
             new(FilterType.Peak, 4000, 4, 1.0),
             new(FilterType.HighShelf, 8000, 1.5, 0.7),
         }),
-        new("warzone", "🪖", "Warzone", "Uzak ayak sesi ve araçlar belirgin, silah sesi kulak patlatmaz.", new EqBand[]
+        new("warzone", "💣", "Warzone", "Uzak ayak sesi ve araçlar belirgin, silah sesi kulak patlatmaz.", new EqBand[]
         {
             new(FilterType.LowShelf, 120, -4, 0.7),
             new(FilterType.Peak, 500, -1.5, 1.0),
