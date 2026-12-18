@@ -25,7 +25,8 @@ Program açılışta "ayar klasörüne yazılamadı" derse sağ tık → **Yöne
 ## Bilmen gerekenler
 
 - Program Equalizer APO'nun `config.txt` dosyasını kendi profiline yönlendirir. Eski ayarların ilk seferde `config.txt.yedek` olarak saklanır.
-- Kapat düğmesiyle ses orijinal haline döner.
+- Sağ üstteki Açık/Kapalı düğmesiyle ses orijinal haline döner.
+- Pencereyi kapatınca (X) program sistem tepsisine küçülür ve arka planda çalışır. Tekrar açmak için tepsideki simgeye tıkla. Tamamen kapatmak için simgeye sağ tıkla → **Çıkış**.
 - Çok yüksek yükseltmede ses cızırtı yapabilir; program bunun için uyarı gösterir.
 
 ## Kaynak koddan derleme

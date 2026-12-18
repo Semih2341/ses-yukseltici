@@ -17,6 +17,7 @@ public partial class MainWindow : Window
     public MainWindow()
     {
         InitializeComponent();
+        SetupTray();
 
         foreach (var preset in Presets.All)
         {
@@ -92,6 +93,7 @@ public partial class MainWindow : Window
     private void Apply()
     {
         _settings.Save();
+        UpdateTray();
         var preset = Presets.Find(_settings.PresetId);
         if (_configDir == null)
         {
